@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Daniel</title>
+</head>
+<body>
+    <h1>Daniel</h1>
+    <p>Daniel is a software developer with a passion for creating innovative solutions. He has experience in various programming languages and enjoys working on both front-end and back-end development projects. In his free time, Daniel likes to explore new technologies and contribute to open-source projects.</p>
+</body>
+</html>
+{

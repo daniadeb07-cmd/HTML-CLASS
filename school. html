@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <img src="bg (1).jpg" alt="Background Image" style="width: 100%; height: auto;">
+    <a href="home">home</a> &nbsp;&nbsp; <a href="ourcollege.html">our college</a> &nbsp;&nbsp; <a href="studentlife.html">student life</a> &nbsp;&nbsp; <a href="Parents.html">Parents</a> <a href="Learning">learning</a> &nbsp;&nbsp; <a href="wellbeing">wellbeing</a> &nbsp;&nbsp; <a href="Specialist">Specialist</a> &nbsp;&nbsp; <a href="international">international</a>&nbsp;&nbsp; <a href="Communications">Communications</a>
+    <h2><strong>College tours</strong></h2>
+    <h3><strong>Expereience life at our college</strong></h3>
+    <h4>Choosing the right educational environment for your child is a significant decision. We beleieve the best way to fell the spirit of our community is to experience it firsthand. We offer regular college tours, providing prospective students and their families with an opportunity to explore our campus, meet our staff and students, and learn about our programs and facilities. During the tour, you will have the chance to see our state-of-the-art classrooms, science labs, sports facilities, and arts spaces. Our knowledgeable guides will share insights into our curriculum, extracurricular activities, and the supportive community that makes our college unique. We encourage you to join us for a tour and discover why our college is the perfect place for your child's educational journey.</h4>
+    
+<h4>Our principal, Robyn McLachlan, Invites you to join her for a personal tour of the college. These tours offer a unique opportunity to expleore our facilities, obeserve our classrooms in action, and discuss how we support every student's journey. <h4>
+<h4><strong>Please complete the booking form below to secure your place.</strong></h4>
+
+<form>
+  <label for="name">Name</label>
+  <input type="text" id="name" name="name"><br><br>
+  <label for="email">Email:</label>
+  <input type="email" id="email" name="email"><br><br>
+  <input type="submit" value="Submit">
+</form>
+
+</body>
+</html>
